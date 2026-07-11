@@ -125,7 +125,7 @@
         RU {
             bindings = <
 &ht_mo_kp 4 TAB   &kp Q  &kp W  &kp E   &kp R             &td_t_backslash  &kp Y              &kp U              &td_i_o              &kp LEFT_BRACKET  &kp P             &kp BACKSPACE
-&kp LEFT_SHIFT    &kp A  &kp S  &kp D   &kp F             &kp G            &kp H              &kp J              &kp K                &kp L             &kp SEMICOLON     &kp LEFT_ALT
+&kp LEFT_SHIFT    &kp A  &kp S  &kp D   &kp F             &kp G            &kp H              &kp J              &kp K                &kp L             &kp SEMICOLON     &kp LEFT_SHIFT
 &kp LEFT_CONTROL  &kp Z  &kp X  &kp C   &kp V             &kp B            &kp N              &td_m_bracket      &kp COMMA            &kp DOT           &kp SINGLE_QUOTE  &kp ESCAPE
                                 &TO_EN  &kp LEFT_COMMAND  &kp SPACE        &ht_mo_kp 2 ENTER  &td_comma_qustion  &td_dot_exclamation
             >;
@@ -134,7 +134,7 @@
         NAV {
             bindings = <
 &ht_mo_kp 4 TAB   &none  &kp N7        &kp N8        &kp N9            &none  &kp LA(LEFT)              &kp LA(DOWN)               &kp LA(UP)            &kp LA(RIGHT)          &kp PG_UP      &kp BSPC
-&kp LEFT_SHIFT    &none  &kp NUMBER_4  &kp N5        &kp NUMBER_6      &none  &kp LEFT                  &kp DOWN                   &kp UP                &kp RIGHT              &kp PAGE_DOWN  &kp LEFT_ALT
+&kp LEFT_SHIFT    &none  &kp NUMBER_4  &kp N5        &kp NUMBER_6      &none  &kp LEFT                  &kp DOWN                   &kp UP                &kp RIGHT              &kp PAGE_DOWN  &kp LEFT_SHIFT
 &kp LEFT_CONTROL  &none  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3      &none  &kp LS(LG(LEFT_BRACKET))  &kp LS(LG(RIGHT_BRACKET))  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &none          &kp ESCAPE
                                        &kp NUMBER_0  &kp LEFT_COMMAND  &none  &kp ENTER                 &none                      &none
             >;
@@ -143,7 +143,7 @@
         SYM {
             bindings = <
 &ht_mo_kp 4 TAB   &kp QUESTION     &kp ASTERISK   &kp UNDERSCORE    &kp SEMICOLON   &kp COLON             &kp DOUBLE_QUOTES      &kp SINGLE_QUOTE  &kp HASH           &kp GRAVE         &kp SLASH      &kp BSPC
-&kp LEFT_SHIFT    &kp EXCLAMATION  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE   &kp RIGHT_BRACKET  &kp GREATER_THAN  &kp BACKSLASH  &kp LEFT_ALT
+&kp LEFT_SHIFT    &kp EXCLAMATION  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE   &kp RIGHT_BRACKET  &kp GREATER_THAN  &kp BACKSLASH  &kp LEFT_SHIFT
 &kp LEFT_CONTROL  &kp PLUS         &td_minus_alt  &kp EQUAL         &kp PIPE        &kp AMPERSAND         &kp AT_SIGN            &kp DOLLAR        &kp CARET          &kp LS(GRAVE)     &kp PERCENT    &kp ESCAPE
                                                   &none             &none           &none                 &none                  &none             &none
             >;
