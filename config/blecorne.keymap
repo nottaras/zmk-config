@@ -134,10 +134,10 @@
 
         SYM {
             bindings = <
-&ht_mo_kp 4 TAB   &kp QUESTION  &kp EXCLAMATION  &kp UNDERSCORE    &kp SEMICOLON   &kp COLON             &kp DOUBLE_QUOTES      &kp SINGLE_QUOTE  &kp GRAVE          &kp SLASH         &kp BACKSLASH  &kp BSPC
-&kp LEFT_SHIFT    &kp ASTERISK  &kp LESS_THAN    &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE   &kp RIGHT_BRACKET  &kp GREATER_THAN  &kp DOLLAR     &kp LEFT_ALT
-&kp LEFT_CONTROL  &kp PLUS      &td_minus_alt    &kp EQUAL         &kp PIPE        &kp AMPERSAND         &kp AT_SIGN            &kp HASH          &kp CARET          &kp LS(GRAVE)     &kp PERCENT    &kp ESCAPE
-                                                 &none             &kp LEFT_GUI    &none                 &none                  &none             &none
+&ht_mo_kp 4 TAB   &kp UNDERSCORE  &kp EXCLAMATION  &kp QUESTION      &kp SEMICOLON   &kp COLON             &kp GRAVE              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp SLASH         &kp BACKSLASH  &kp BSPC
+&kp LEFT_SHIFT    &kp ASTERISK    &kp LESS_THAN    &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &kp DOLLAR     &kp LEFT_ALT
+&kp LEFT_CONTROL  &kp PLUS        &kp EQUAL        &td_minus_alt     &kp PIPE        &kp AMPERSAND         &kp AT_SIGN            &kp LS(GRAVE)      &kp HASH           &kp CARET         &kp PERCENT    &kp ESCAPE
+                                                   &none             &none           &none                 &none                  &none              &none
             >;
         };
 
