@@ -47,12 +47,15 @@
             tapping-term-ms = <300>;
         };
 
-        td_t_backslash: td_t_backslash {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            bindings = <&kp T>, <&kp BACKSLASH>;
+        // Tap sends the second key, hold sends the first key: &ht_kp_kp HOLD TAP
+        // tapping-term-ms is the hold threshold for all keys that use this behavior.
+        ht_kp_kp: ht_kp_kp {
+            compatible = "zmk,behavior-hold-tap";
+            bindings = <&kp>, <&kp>;
 
-            tapping-term-ms = <300>;
+            #binding-cells = <2>;
+            tapping-term-ms = <250>;
+            flavor = "tap-preferred";
         };
 
         ht_mo_kp: ht_mo_kp {
@@ -72,14 +75,6 @@
             #binding-cells = <2>;
             tapping-term-ms = <500>;
             flavor = "hold-preferred";
-        };
-
-        td_minus_alt: td_minus_alt {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            bindings = <&kp KP_MINUS>, <&kp LA(MINUS)>;
-
-            tapping-term-ms = <300>;
         };
     };
 
@@ -119,10 +114,10 @@
 
         RU {
             bindings = <
-&ht_mo_kp L_BLE TAB  &kp Q  &kp W  &kp E   &kp R             &td_t_backslash  &kp Y                  &kp U             &td_i_o     &kp LEFT_BRACKET  &kp P             &kp BACKSPACE
-&sk LEFT_SHIFT       &kp A  &kp S  &kp D   &kp F             &kp G            &kp H                  &kp J             &kp K       &kp L             &kp SEMICOLON     &kp LEFT_ALT
-&kp LEFT_CONTROL     &kp Z  &kp X  &kp C   &kp V             &kp B            &kp N                  &td_m_bracket     &kp COMMA   &kp DOT           &kp SINGLE_QUOTE  &kp ESCAPE
-                                   &TO_EN  &kp LEFT_COMMAND  &kp SPACE        &ht_mo_kp L_NAV ENTER  &kp LS(NUMBER_6)  &kp LS(N7)
+&ht_mo_kp L_BLE TAB  &kp Q  &kp W  &kp E   &kp R             &ht_kp_kp BACKSLASH T  &kp Y                  &kp U             &td_i_o     &kp LEFT_BRACKET  &kp P             &kp BACKSPACE
+&sk LEFT_SHIFT       &kp A  &kp S  &kp D   &kp F             &kp G                  &kp H                  &kp J             &kp K       &kp L             &kp SEMICOLON     &kp LEFT_ALT
+&kp LEFT_CONTROL     &kp Z  &kp X  &kp C   &kp V             &kp B                  &kp N                  &td_m_bracket     &kp COMMA   &kp DOT           &kp SINGLE_QUOTE  &kp ESCAPE
+                                   &TO_EN  &kp LEFT_COMMAND  &kp SPACE              &ht_mo_kp L_NAV ENTER  &kp LS(NUMBER_6)  &kp LS(N7)
             >;
         };
 
@@ -137,10 +132,10 @@
 
         SYM {
             bindings = <
-&ht_mo_kp L_BLE TAB  &kp UNDERSCORE  &kp EXCLAMATION  &kp QUESTION      &kp SEMICOLON   &kp COLON             &kp GRAVE              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp SLASH         &kp BACKSLASH  &kp BSPC
-&sk LEFT_SHIFT       &kp ASTERISK    &kp LESS_THAN    &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &kp DOLLAR     &kp LEFT_ALT
-&kp LEFT_CONTROL     &kp PLUS        &kp EQUAL        &td_minus_alt     &kp PIPE        &kp AMPERSAND         &kp AT_SIGN            &kp LS(GRAVE)      &kp HASH           &kp CARET         &kp PERCENT    &kp ESCAPE
-                                                      &none             &none           &none                 &none                  &none              &none
+&ht_mo_kp L_BLE TAB  &kp UNDERSCORE  &kp EXCLAMATION  &kp QUESTION                  &kp SEMICOLON   &kp COLON             &kp GRAVE              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp SLASH         &kp BACKSLASH  &kp BSPC
+&sk LEFT_SHIFT       &kp ASTERISK    &kp LESS_THAN    &kp LEFT_BRACKET              &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &kp DOLLAR     &kp LEFT_ALT
+&kp LEFT_CONTROL     &kp PLUS        &kp EQUAL        &ht_kp_kp LA(MINUS) KP_MINUS  &kp PIPE        &kp AMPERSAND         &kp AT_SIGN            &kp LS(GRAVE)      &kp HASH           &kp CARET         &kp PERCENT    &kp ESCAPE
+                                                      &none                         &none           &none                 &none                  &none              &none
             >;
         };
 
