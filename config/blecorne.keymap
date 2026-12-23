@@ -31,22 +31,6 @@
     };
 
     behaviors {
-        td_m_bracket: td_m_bracket {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            bindings = <&kp M>, <&kp RIGHT_BRACKET>;
-
-            tapping-term-ms = <300>;
-        };
-
-        td_i_o: td_i_o {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            bindings = <&kp I>, <&kp O>;
-
-            tapping-term-ms = <300>;
-        };
-
         // Tap sends the second key, hold sends the first key: &ht_kp_kp HOLD TAP
         // tapping-term-ms is the hold threshold for all keys that use this behavior.
         ht_kp_kp: ht_kp_kp {
@@ -118,10 +102,10 @@
 
         RU {
             bindings = <
-&ht_mo_kp L_BLE TAB  &kp Q  &kp W  &kp E   &kp R             &ht_kp_kp BACKSLASH T  &kp Y                  &kp U             &td_i_o     &kp LEFT_BRACKET  &kp P             &kp BACKSPACE
-&sk LEFT_SHIFT       &kp A  &kp S  &kp D   &kp F             &kp G                  &kp H                  &kp J             &kp K       &kp L             &kp SEMICOLON     &kp LEFT_ALT
-&kp LEFT_CONTROL     &kp Z  &kp X  &kp C   &kp V             &kp B                  &kp N                  &td_m_bracket     &kp COMMA   &kp DOT           &kp SINGLE_QUOTE  &kp ESCAPE
-                                   &TO_EN  &kp LEFT_COMMAND  &kp SPACE              &ht_mo_kp L_NAV ENTER  &kp LS(NUMBER_6)  &kp LS(N7)
+&ht_mo_kp L_BLE TAB  &kp Q  &kp W  &kp E   &kp R             &ht_kp_kp BACKSLASH T  &kp Y                  &kp U                      &ht_kp_kp O I  &kp LEFT_BRACKET  &kp P             &kp BACKSPACE
+&sk LEFT_SHIFT       &kp A  &kp S  &kp D   &kp F             &kp G                  &kp H                  &kp J                      &kp K          &kp L             &kp SEMICOLON     &kp LEFT_ALT
+&kp LEFT_CONTROL     &kp Z  &kp X  &kp C   &kp V             &kp B                  &kp N                  &ht_kp_kp RIGHT_BRACKET M  &kp COMMA      &kp DOT           &kp SINGLE_QUOTE  &kp ESCAPE
+                                   &TO_EN  &kp LEFT_COMMAND  &kp SPACE              &ht_mo_kp L_NAV ENTER  &kp LS(NUMBER_6)           &kp LS(N7)
             >;
         };
 
