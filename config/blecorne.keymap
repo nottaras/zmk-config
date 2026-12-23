@@ -17,16 +17,18 @@
 
 / {
     macros {
+        // GLOBE switches the language on the iPad. F18 and F17 set it on the Mac.
+        // Keep GLOBE first: the F-key must set the final language on the Mac.
         TO_RU: switch_to_ru {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp F18 &to L_RU>;
+            bindings = <&kp GLOBE &kp F18 &to L_RU>;
         };
 
         TO_EN: switch_to_en {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp F17 &to L_BASE>;
+            bindings = <&kp GLOBE &kp F17 &to L_BASE>;
         };
     };
 
